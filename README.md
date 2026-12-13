@@ -21,6 +21,8 @@ Developing and maintaining web and mobile applications using **React, React Nati
 
 Collaborating with a development team through **Git-based workflows**, creating feature-specific branches and Pull Requests, participating in Code Reviews, and contributing to feature implementation, debugging, and application improvements. Also working with form handling, validation, and responsive UI development.
 
+**Pazan Links:** [Website](https://pazanfarm.com) · [Google Play](https://play.google.com/store/apps/details?id=com.pazan&hl=en) · [Instagram](https://www.instagram.com/pazanfarm/) · [LinkedIn](https://www.linkedin.com/company/pazanfarm)
+
 ### 🛠️ Tech Stack
 
 **Frontend & Mobile**
