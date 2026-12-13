@@ -12,7 +12,6 @@ I'm interested in writing clean, maintainable code and understanding the enginee
 
 - 💻 Interested in Web Development and Software Engineering.
 - ⚛️ Working with React, Next.js, and React Native.
-- 🔧 Exploring Backend Development with Python and Django.
 - 🏗️ Building **MehTech**, a full-stack e-commerce learning project.
 - 📚 Continuously learning about software architecture, clean code, testing, and security.
 
@@ -30,12 +29,6 @@ I'm interested in writing clean, maintainable code and understanding the enginee
 ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=fff)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=fff)
 
-**Backend & Database**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=fff)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=fff)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=fff)
-
 **Tools & Workflow**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=fff)
@@ -44,12 +37,25 @@ I'm interested in writing clean, maintainable code and understanding the enginee
 
 ---
 
+### 🌱 Currently Exploring
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=fff)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=fff)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=fff)
+
+- Backend Development
+- Python & Django
+- REST API Development
+- Database Design
+- Software Architecture & Testing
+
+---
+
 ### 🎯 Current Focus
 
 - Full-Stack Development
-- Backend Engineering with Python & Django
 - Web Engineering Fundamentals
-- Software Architecture & Clean Code
+- Clean Code & Software Architecture
 - Testing, Security & Performance
 
 ---
