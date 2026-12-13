@@ -9,14 +9,14 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=40&duration=3000&pause=5000&color=FDE68A&center=true&vCenter=true&width=700&height=65&lines=I'm+Nima+MohsenDoust+%F0%9F%99%82"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=44&duration=3000&pause=5000&color=FDE68A&center=true&vCenter=true&width=800&height=75&lines=I'm+Nima+MohsenDoust+%F0%9F%99%82"
     alt="I'm Nima MohsenDoust 🙂"
   />
 </p>
 
 <h3 align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Roboto&weight=500&size=22&duration=4000&pause=6000&color=FDE047&center=true&vCenter=true&width=750&height=40&lines=Software+Developer+%7C+React%2C+Next.js+%26+React+Native"
+    src="https://readme-typing-svg.demolab.com?font=Roboto&weight=500&size=24&duration=4000&pause=6000&color=FDE047&center=true&vCenter=true&width=850&height=45&lines=Software+Developer+%7C+React%2C+Next.js+%26+React+Native"
     alt="Software Developer | React, Next.js & React Native"
   />
 </h3>
@@ -109,9 +109,6 @@ A **Full-Stack E-Commerce Project** focused on backend development and software 
 ### 📫 Connect
 
 <p align="center">
-  <a href="https://github.com/NimaMohsendoust85">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
   <a href="https://www.linkedin.com/in/nima-mohsendoust-a1a791362/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
