@@ -1,19 +1,28 @@
-<h1 align="center">
+
+<!-- Animated Header -->
+<p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=3000&pause=5000&color=FDE68A&center=true&vCenter=true&width=600&height=60&lines=Nima+MohsenDoust"
-    alt="Nima MohsenDoust"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:FDE68A,50:FDE9A8,100:FDE68A&height=100&section=header"
+    width="100%"
   />
-</h1>
+</p>
+
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=3000&pause=5000&color=FDE68A&center=true&vCenter=true&width=650&height=60&lines=I'm+Nima+MohsenDoust+%F0%9F%99%82"
+    alt="I'm Nima MohsenDoust 🙂"
+  />
+</p>
 
 <h3 align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Roboto&weight=500&size=20&duration=4000&pause=6000&color=FACC15&center=true&vCenter=true&width=700&height=35&lines=Software+Developer+%7C+Frontend+%26+Mobile+Development"
+    src="https://readme-typing-svg.demolab.com?font=Roboto&weight=500&size=20&duration=4000&pause=6000&color=FDE047&center=true&vCenter=true&width=700&height=35&lines=Software+Developer+%7C+React%2C+Next.js+%26+React+Native"
     alt="Software Developer | React, Next.js & React Native"
   />
 </h3>
 
 <p align="center">
-  Building reliable applications and growing through real-world experience.
+  Frontend & Mobile Developer passionate about building clean, scalable, and reliable applications.
 </p>
 
 ---
@@ -109,4 +118,21 @@ A **Full-Stack E-Commerce Project** focused on backend development and software 
   <a href="mailto:nimamohsendoust0@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
+</p>
+
+<br />
+<br />
+<br />
+
+<!-- Closing Message -->
+<p align="center">
+  <i>Always learning, always building, always improving. 🚀</i>
+</p>
+
+<!-- Animated Footer -->
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:FDE68A,50:FDE9A8,100:FDE68A&height=100&section=footer"
+    width="100%"
+  />
 </p>
