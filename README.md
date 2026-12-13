@@ -1,5 +1,3 @@
-![GitHub Header](./assets/github-header.png)
-
 <h3 align="center">Software Developer | Frontend & Mobile Development</h3>
 
 <p align="center">
