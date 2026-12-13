@@ -9,14 +9,14 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=3000&pause=5000&color=FDE68A&center=true&vCenter=true&width=650&height=60&lines=I'm+Nima+MohsenDoust+%F0%9F%99%82"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=40&duration=3000&pause=5000&color=FDE68A&center=true&vCenter=true&width=700&height=65&lines=I'm+Nima+MohsenDoust+%F0%9F%99%82"
     alt="I'm Nima MohsenDoust 🙂"
   />
 </p>
 
 <h3 align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Roboto&weight=500&size=20&duration=4000&pause=6000&color=FDE047&center=true&vCenter=true&width=700&height=35&lines=Software+Developer+%7C+React%2C+Next.js+%26+React+Native"
+    src="https://readme-typing-svg.demolab.com?font=Roboto&weight=500&size=22&duration=4000&pause=6000&color=FDE047&center=true&vCenter=true&width=750&height=40&lines=Software+Developer+%7C+React%2C+Next.js+%26+React+Native"
     alt="Software Developer | React, Next.js & React Native"
   />
 </h3>
