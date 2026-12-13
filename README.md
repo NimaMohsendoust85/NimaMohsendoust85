@@ -1,4 +1,16 @@
-<h3 align="center">Software Developer | Frontend & Mobile Development</h3>
+<h1 align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=3000&pause=5000&color=FDE68A&center=true&vCenter=true&width=600&height=60&lines=Nima+MohsenDoust"
+    alt="Nima MohsenDoust"
+  />
+</h1>
+
+<h3 align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Roboto&weight=500&size=20&duration=4000&pause=6000&color=FACC15&center=true&vCenter=true&width=700&height=35&lines=Software+Developer+%7C+Frontend+%26+Mobile+Development"
+    alt="Software Developer | React, Next.js & React Native"
+  />
+</h3>
 
 <p align="center">
   Building reliable applications and growing through real-world experience.
@@ -8,20 +20,22 @@
 
 ### 👨‍💻 About Me
 
-I'm a Software Developer focused on **Frontend and Mobile Development**, interested in clean code, software architecture, and building maintainable applications.
+I'm a **Software Developer** focused on **Frontend and Mobile Development**, interested in clean code, software architecture, and building maintainable applications.
 
-Currently expanding my skills in **Backend Development** and Full-Stack Engineering.
+Currently expanding my skills in **Backend Development** and **Full-Stack Engineering**.
 
 ### 💼 Experience
 
 **Frontend & Mobile Developer — [Pazan Farm](https://pazanfarm.com)**  
 *June 2024 – Present*
 
-Developing and maintaining web and mobile applications using **React, React Native, and Expo**. Experienced in integrating REST APIs and backend services, managing application state, and building reusable UI components.
+Developing and maintaining web and mobile applications using **React, React Native, and Expo**. Experienced in integrating **REST APIs and backend services**, managing application state, and building reusable UI components.
 
-Collaborating with a development team through **Git-based workflows**, creating feature-specific branches and Pull Requests, participating in Code Reviews, and contributing to feature implementation, debugging, and application improvements. Also working with form handling, validation, and responsive UI development.
+Collaborating with a development team through **Git-based workflows**, creating feature-specific branches and Pull Requests, participating in **Code Reviews**, and contributing to feature implementation, debugging, and application improvements. Also working with form handling, validation, and responsive UI development.
 
 **Pazan Links:** [Website](https://pazanfarm.com) · [Google Play](https://play.google.com/store/apps/details?id=com.pazan&hl=en) · [Instagram](https://www.instagram.com/pazanfarm/) · [LinkedIn](https://www.linkedin.com/company/pazanfarm)
+
+---
 
 ### 🛠️ Tech Stack
 
@@ -65,16 +79,23 @@ Collaborating with a development team through **Git-based workflows**, creating 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=fff)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=fff)
 
+---
+
 ### 🌱 Currently Exploring
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=fff)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=fff)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=fff)
 
+---
+
 ### 🚀 Featured Project
 
-**[MehTech](https://github.com/NimaMohsendoust85/MehTech)**  
-A full-stack e-commerce project focused on backend development and software engineering practices.
+**[MehTech](https://github.com/NimaMohsendoust85/MehTech)**
+
+A **Full-Stack E-Commerce Project** focused on backend development and software engineering practices.
+
+---
 
 ### 📫 Connect
 
